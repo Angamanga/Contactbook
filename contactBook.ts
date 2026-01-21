@@ -26,7 +26,7 @@ function addContact(contact: Contact):void {
 function listContacts(): void {    
     console.log(`I have ${contacts.length} ${contacts.length === 1 ? 'contact' : 'contacts'} in total:`);
     contacts.forEach(contact => {
-        console.log(`* ${contact.name} (id: ${contact.id}), email: ${contact.email ?? '-'} Phone: ${contact.phone ?? '-'} Tags: ${contact.tags?.join(', ') ?? '-'}`);
+        console.log(`* id: ${contact.id}, name: ${contact.name}, email: ${contact.email ?? '-'}, phone: ${contact.phone ?? '-'}, tags: ${contact.tags?.join(', ') ?? '-'}`);
     });
 }
 
